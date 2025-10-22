@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+header {
+  width: 100%;
+  height: 10vh;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  z-index: 1;
+  background-color: white;
+}
+nav {
+  display: flex;
+  width: 80%;
+  justify-self: center;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  width: 40%;
+}
+
+.dropdownmenu {
+  position: absolute;
+  width: 120px;
+  height: 100px;
+  display: none;
+  flex-direction: column;
+  background-color: white;
+  z-index: 1;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown:hover .dropdownmenu {
+  display: block;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.dropdownmenu li a:hover {
+  color: blue;
+}
+ul li {
+  padding-left: 1.2rem;
+}
+ul li a {
+  color: black;
+}
+a {
+  text-decoration: none;
+}
+.logo {
+  width: 10%;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.button {
+  width: 40%;
+  display: flex;
+  justify-content: end;
+}
+
+.button a {
+  padding: 0.5rem 1.3rem 0.5rem 1.3rem;
+  border-radius: 1.3rem;
+}
+.button a:nth-child(1) {
+  background-color: white;
+  color: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  margin-right: 0.5rem;
+}
+.button a:nth-child(1):hover {
+  background-color: white;
+  color: rgba(0, 0, 0, 0.7);
+  border: 1px solid black;
+  margin-right: 0.5rem;
+}
+.button a:nth-child(2) {
+  background-color: #5489ff;
+  color: white;
+  border: 1px solid #5489ff;
+}
+body {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+section#home {
+  margin-top: 10%;
+  height: 100vh;
+  width: 80%;
+  z-index: 0;
+  display: flex;
+}
+section#home h1 {
+  font-size: 4.1rem;
+  background: linear-gradient(red, blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+section#home .col:nth-child(1) {
+  width: 40%;
+  height: 72%;
+}
+section#home .col:nth-child(2) {
+  width: 60%;
+  height: 72%;
+  background: url(market-launch-pana.svg);
+}
+section#home .col .buttons a {
+  width: 100%;
+  height: 100px;
+  padding: 0.7rem 1.3rem 0.7rem 1.3rem;
+  border-radius: 1.3rem;
+  margin-right: 1rem;
+}
+section#home .col .buttons {
+  margin-top: 1.5rem;
+}
+section#home .col .buttons a:nth-child(1) {
+  color: white;
+  background-color: #5489ff;
+  border: 1px solid #5489ff;
+}
+section#home .col .buttons a:nth-child(2) {
+  color: #5489ff;
+  background-color: white;
+  border: 1px solid #5489ff;
+}
+section#home .col h3 {
+  font-size: 1.1rem;
+  color: rgba(0, 0, 0, 0.4);
+  font-weight: 300;
+}
+section#home .col .buttons a:nth-child(2):hover {
+  background-color: #5489ff;
+  color: white;
+}
+section#about {
+  margin-top: 10%;
+  height: 100vh;
+  width: 80%;
+  z-index: 0;
+  display: flex;
+}
+section#about h1 {
+  font-size: 4.1rem;
+  background: linear-gradient(red, blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+section#about .col:nth-child(1) {
+  width: 40%;
+  height: 72%;
+}
+section#about .col:nth-child(2) {
+  width: 60%;
+  height: 72%;
+  background: url(about.svg);
+}
+section#about .col .buttons a {
+  width: 100%;
+  height: 100px;
+  padding: 0.7rem 1.3rem 0.7rem 1.3rem;
+  border-radius: 1.3rem;
+  margin-right: 1rem;
+}
+section#about .col .buttons {
+  margin-top: 1.5rem;
+}
+section#about .col .buttons a:nth-child(1) {
+  color: white;
+  background-color: #5489ff;
+  border: 1px solid #5489ff;
+}
+section#about .col .buttons a:nth-child(2) {
+  color: #5489ff;
+  background-color: white;
+  border: 1px solid #5489ff;
+}
+section#about .col h3 {
+  font-size: 1.1rem;
+  color: rgba(0, 0, 0, 0.4);
+  font-weight: 300;
+}
+section#about .col .buttons a:nth-child(2):hover {
+  background-color: #5489ff;
+  color: white;
+}
+
+.gradient {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(red, black);
+  opacity: 0;
+}
+.gradient:hover {
+  cursor: pointer;
+  opacity: 0.4;
+}
+
+@media (max-width: 750px) {
+  ul {
+    display: none;
+  }
+
+  .logo {
+    width: 50%;
+  }
+
+  .button a {
+    padding: 0.3rem 1.8rem 0.3rem 1.8rem;
+    display: flex;
+    align-items: center;
+    border-radius: 1.8rem;
+  }
+  section#home {
+    margin-top: 20%;
+    flex-wrap: wrap;
+    height: auto;
+  }
+  section#home .col:nth-child(1) {
+    width: 100%;
+  }
+  section#about {
+    flex-wrap: wrap;
+    height: auto;
+  }
+  section#about .col:nth-child(1) {
+    width: 100%;
+  }
+}
